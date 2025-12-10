@@ -1,0 +1,1 @@
+ D:\\Semestre\ 5\\CSC\ 372\\PROJECTS\\JobLink\\.dart_tool\\flutter_build\\c48d38248f8cc3ff332accb8a933ddf6\\native_assets.json: 
