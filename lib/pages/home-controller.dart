@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'accueil.dart';
 import 'candidatures.dart';
+import 'favoris.dart';
 import 'profil.dart';
 
 class HomeController extends StatefulWidget {
@@ -13,11 +14,12 @@ class HomeController extends StatefulWidget {
 class _HomeControllerState extends State<HomeController> {
   int _currentIndex = 0;
 
-  // Liste des pages
+  // Liste des pages - DOIT CONTENIR 4 PAGES
   final List<Widget> _pages = [
-    Accueil(),
-    Candidatures(),
-    Profil(),
+    Accueil(),           // index 0
+    Candidatures(),      // index 1
+    Favoris(),           // index 2
+    Profil(),            // index 3
   ];
 
   @override
@@ -44,6 +46,11 @@ class _HomeControllerState extends State<HomeController> {
             icon: Icon(Icons.description_outlined),
             activeIcon: Icon(Icons.description),
             label: "Candidatures",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.favorite_outline),
+            activeIcon: Icon(Icons.favorite),
+            label: "Favoris",
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person_outline),
