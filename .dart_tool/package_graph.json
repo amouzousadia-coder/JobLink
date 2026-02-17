@@ -1,14 +1,15 @@
 {
   "roots": [
-    "first_app"
+    "joblink"
   ],
   "packages": [
     {
-      "name": "first_app",
+      "name": "joblink",
       "version": "1.0.0+1",
       "dependencies": [
         "cupertino_icons",
-        "flutter"
+        "flutter",
+        "provider"
       ],
       "devDependencies": [
         "flutter_lints",
@@ -17,7 +18,7 @@
     },
     {
       "name": "flutter_lints",
-      "version": "5.0.0",
+      "version": "2.0.3",
       "dependencies": [
         "lints"
       ]
@@ -58,8 +59,17 @@
       ]
     },
     {
+      "name": "provider",
+      "version": "6.1.5+1",
+      "dependencies": [
+        "collection",
+        "flutter",
+        "nested"
+      ]
+    },
+    {
       "name": "lints",
-      "version": "5.1.1",
+      "version": "2.1.1",
       "dependencies": []
     },
     {
@@ -71,7 +81,7 @@
     },
     {
       "name": "meta",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "dependencies": []
     },
     {
@@ -122,7 +132,7 @@
     },
     {
       "name": "matcher",
-      "version": "0.12.17",
+      "version": "0.12.18",
       "dependencies": [
         "async",
         "meta",
@@ -133,7 +143,7 @@
     },
     {
       "name": "test_api",
-      "version": "0.7.6",
+      "version": "0.7.9",
       "dependencies": [
         "async",
         "boolean_selector",
@@ -153,15 +163,22 @@
     },
     {
       "name": "material_color_utilities",
-      "version": "0.11.1",
+      "version": "0.13.0",
       "dependencies": [
         "collection"
       ]
     },
     {
       "name": "characters",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "dependencies": []
+    },
+    {
+      "name": "nested",
+      "version": "1.0.0",
+      "dependencies": [
+        "flutter"
+      ]
     },
     {
       "name": "async",
@@ -205,7 +222,7 @@
     },
     {
       "name": "source_span",
-      "version": "1.10.1",
+      "version": "1.10.2",
       "dependencies": [
         "collection",
         "path",

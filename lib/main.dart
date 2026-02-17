@@ -1,8 +1,22 @@
-import 'package:first_app/pages/home-controller.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:joblink/pages/home-controller.dart';
+
+import 'providers/user_provider.dart';
+import 'providers/offer_provider.dart';
+import 'providers/application_provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => UserProvider()),
+        ChangeNotifierProvider(create: (_) => OfferProvider()),
+        ChangeNotifierProvider(create: (_) => ApplicationProvider()),
+      ],
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -13,7 +27,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Joblink',
       debugShowCheckedModeBanner: false,
-      home: HomeController(), // ← Changez ici
+      home: HomeController(),
     );
   }
 }
