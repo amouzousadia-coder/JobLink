@@ -1,0 +1,9 @@
+# Build files
+build/
+.gradle/
+*.apk
+*.so
+*.aab
+.dart_tool/
+.packages
+pubspec.lock
